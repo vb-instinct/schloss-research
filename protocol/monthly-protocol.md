@@ -59,3 +59,10 @@ For each market record discovery counts, actual coverage and missing data. For s
 When newly published filings, prices, corporate actions or corrected vendor fields are checked during a run or a separately assigned update, revise affected rows promptly after verification. Record revision date, evidence and reason, distinguishing price change from book erosion, dilution or distributions. Retain the prior report snapshot and repository history. New externally published data alone does not mean the table has refreshed. No continuous/live feed is claimed. If event-driven monitoring is requested, establish its sources, cadence and coverage separately.
 
 Use the same verified data for the hosted File, repository HTML report and table. Verify all table content at 320px, 390px and 1280px, using stacked labeled rows on phones. After committing, verify raw files and the rebuilt live page, source links and navigation before reporting completion. Research-only verdicts remain valid even when no buy is certified.
+
+## Run notes added 1 December 2026
+
+- A late-day run can fall inside an open ASX session (closes 4pm AEDT). If so, state that ASX quotes may be intraday and keep them unverified. NSE and US quotes are the prior completed session at 9am to 2pm Melbourne.
+- Re-pull CIK-level filing lists for each carried name (SEC submissions index) so reorganised issuers are caught, for example CAAS, whose reporting moved to a new registrant.
+- A new stress test or haircut set must be labelled as such and not compared directly with an earlier month's floor.
+- Vendor count jumps (US base hits +23% in December) are reported with the cause marked untested.
