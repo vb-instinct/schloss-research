@@ -1,0 +1,11 @@
+> **Technical note for analysts.** Dense working notes with shorthand. New here? Start with the [plain-English summary](../../docs/01-summary.md). Research only, not advice.
+
+NSE carried-name diligence refresh (1 Dec 2026). CMP from Screener.in company pages (vendor, undated; expected 30 Nov close). Balance sheets are the latest column on each company page (Sep-2026 for all three). Screener labels that column Sep 2026; we did not open the exchange filings behind it. Research only, not advice.
+
+**DEN NETWORKS: conditional.** Rs.24.7, mcap about Rs.1,178cr (Nov Rs.24.38, +1.3%). No new results since the Sep-2026 quarter reviewed in November: equity Rs.3,858cr, borrowings Rs.12cr, investments Rs.419cr, P/B 0.31. Sales Rs.233cr in the Sep quarter, operating profit Rs.7cr, net profit Rs.37cr (mostly treasury income). Next quarter results are expected around January. A net-net is still not certified because free data does not split current assets. https://www.screener.in/company/DEN/consolidated/
+
+**GSFC: watch.** Rs.136, mcap about Rs.5,423cr (Nov Rs.133, +2.3%). Sep-2026 column: equity Rs.13,072cr (BV Rs.328), P/B 0.41. Sep quarter sales Rs.4,741cr, net profit Rs.200cr (Jun Rs.159cr). **New flag:** borrowings Rs.635cr in the latest column against Rs.27cr at March 2026. Still debt/equity about 0.05, but the jump needs an explanation from the filings, which we have not read (the FY26 annual report check from November is also still open). Still absent from the vendor screen despite page ratios inside its limits; that anomaly is unexplained. https://www.screener.in/company/GSFC/consolidated/
+
+**MAITHAN ALLOYS: conditional.** Rs.842, mcap about Rs.2,451cr (Nov Rs.772.95, +8.9%, so part of last month's discount is gone). Sep-2026 column: equity about Rs.4,571cr (BV Rs.1,570), P/B 0.54; investments Rs.3,595cr exceed market cap. **New flag:** borrowings Rs.626cr against Rs.237cr at March 2026. Net profit by quarter: Mar -Rs.71cr, Jun Rs.396cr (mostly investment marks, per November), Sep Rs.84cr. Operating profit has been about Rs.87cr to Rs.106cr a quarter. Not net-net. The investment portfolio value depends on market prices and has not been tested. https://www.screener.in/company/MAITHANALL/consolidated/
+
+Not examined this run, same as before: Rajesh Exports, Reliance Infra, Veritas, Brightcom, Hinduja Global and all holding-company names.
